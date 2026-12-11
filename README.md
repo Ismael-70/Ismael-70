@@ -1,10 +1,10 @@
-# 👋 Hello it's me HAMENYIMANA Ismaël your IT Support Specialist and android developer!
+# 👋 Hello it's me Geospatial Analyst | GIS & Remote Sensing Specialist | AI & Data Analytics Enthusiast | Electromechanical Technician at Viettel Burundi | Master’s Student | GDG Bujumbura Member
 
 
 ## 🎨 Please feel free to ask me any questions you have about BASIC COMPUTER SKILLS, or any other topic that you are interested in. I am here to help!
 
 ## Tel : +25761731408
-## WhatsApp: +25779883029
+## WhatsApp: +25764105320
 ## Instagram & Twitter : @hamenyimanaisma
 ## LinkedIn : https://www.linkedin.com/in/isma%C3%ABl-hamenyimana-605790186
 
